@@ -1,16 +1,28 @@
-## Hi there 👋
+## Hey, I'm Giuseppe 👋
 
-<!--
-**techbygiusi/techbygiusi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a **24-year-old System Engineer** based in Germany, just a stone's throw from Basel 🇩🇪
 
-Here are some ideas to get you started:
+By day I keep infrastructure running smoothly. By night I'm deep in my **homelab**, breaking things just to fix them better. 🖥️⚡
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🔧 What I'm into
+
+- 🏠 **Homelabbing** self-hosting, networking, tinkering with servers
+- 🌐 **Web stuff** HTML, CSS & JavaScript for fun
+- 🤖 **Vibecoding** letting the vibes guide the commits lately
+- ⚙️ **System Engineering** it's not just a job, it's a lifestyle
+
+---
+
+### 🌱 Always learning, always building
+
+Whether it's spinning up a new service in the homelab or experimenting with a fresh web project, there's always something cooking. 
+
+If you're curious about what I'm up to, feel free to check out my blog 👇
+
+🔗 **[techbygiusi.com](https://techbygiusi.com/)**
+
+---
+
+*Always building something. Usually breaking something first.* 😄
