@@ -1,6 +1,6 @@
 ## Hey, I'm Giuseppe 👋
 
-I'm a **24-year-old System Engineer** based in Germany, just a stone's throw from Basel 🇩🇪
+I'm a **25-year-old System Engineer** based in Germany, just a stone's throw from Basel 🇩🇪
 
 By day I keep infrastructure running smoothly. By night I'm deep in my **homelab**, breaking things just to fix them better. 🖥️⚡
 
